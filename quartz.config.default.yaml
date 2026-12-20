@@ -5,7 +5,9 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: umami
+    host: https://stats.ruicoelho.dev
+    websiteId: 0f83a86d-916e-4a92-9310-b473040e3209
   locale: en-US
   baseUrl: aws-network-fundamentals-notes.ruicoelho.dev
   ignorePatterns:
