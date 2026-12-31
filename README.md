@@ -1,8 +1,10 @@
 # AWS Network Fundamentals Notes
 
-Personal study notes on AWS networking concepts, services, and architecture patterns, built with [Quartz v5](https://quartz.jzhao.xyz/).
+> [!IMPORTANT]
+> **These notes have moved to [notes.ruicoelho.dev/aws-networking](https://notes.ruicoelho.dev/aws-networking/).**
+> This repository is no longer updated. The notes are now in [user-cube/notes](https://github.com/user-cube/notes): to report a mistake or suggest a change, use that repository.
 
-Published at: [aws-network-fundamentals-notes.ruicoelho.dev](https://aws-network-fundamentals-notes.ruicoelho.dev)
+Personal study notes on AWS networking concepts, services, and architecture patterns, built with [Quartz v5](https://quartz.jzhao.xyz/).
 
 ---
 
